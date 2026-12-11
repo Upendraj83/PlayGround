@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>3F Ludo</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <header>
+    <div class="brand"><div class="brand-mark">3F</div><div><strong>LUDO</strong><span>CLASSIC TABLE GAME</span></div></div>
+    <button id="soundBtn" class="icon-btn" title="Sound">♪</button>
+  </header>
+
+  <main>
+    <section class="game-card">
+      <div class="board-wrap">
+        <div id="board" class="board" aria-label="Ludo board"></div>
+      </div>
+    </section>
+
+    <aside class="panel">
+      <div class="turn-head"><span id="turnDot" class="turn-dot red"></span><div><small>NOW PLAYING</small><strong id="turnName">Red</strong></div></div>
+      <div class="players">
+        <div class="player red active" data-player="0"><span></span><b>Red</b><em id="score0">0 / 4</em></div>
+        <div class="player green" data-player="1"><span></span><b>Green</b><em id="score1">0 / 4</em></div>
+        <div class="player yellow" data-player="2"><span></span><b>Yellow</b><em id="score2">0 / 4</em></div>
+        <div class="player blue" data-player="3"><span></span><b>Blue</b><em id="score3">0 / 4</em></div>
+      </div>
+
+      <div class="dice-zone">
+        <div id="dice" class="dice" aria-live="polite"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <button id="rollBtn" class="roll-btn">ROLL DICE</button>
+      </div>
+
+      <div class="log-wrap"><small>MATCH LOG</small><div id="log">Red, roll the dice!</div></div>
+    </aside>
+  </main>
+</div>
+<div id="winModal" class="modal hidden"><div class="modal-card"><div class="trophy">★</div><small>VICTORY</small><h2 id="winText">Red wins!</h2><button id="restartBtn">PLAY AGAIN</button></div></div>
+<script src="game.js"></script>
+</body>
+</html>
